@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Country Mission</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>⚡ The Journey</h1>
+
+  <p>
+    Traveling across Kenya to show drought, neglect, and hidden stories.
+  </p>
+
+  <!-- MAP -->
+  <div id="map"></div>
+
+  <!-- CONTROLS (THIS IS WHAT YOU WERE MISSING) -->
+  <div id="controls">
+    <button id="play">▶️ Play</button>
+    <button id="pause">⏸ Pause</button>
+
+    <label>
+      Speed:
+      <select id="speed">
+        <option value="4000">Slow</option>
+        <option value="2500" selected>Normal</option>
+        <option value="1200">Fast</option>
+      </select>
+    </label>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Your JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+

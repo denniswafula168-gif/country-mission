@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Small Cartoon Character</title>
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #e3f2fd;
+    }
+
+    .character {
+      position: relative;
+    }
+
+    /* Head */
+    .head {
+      width: 120px;
+      height: 120px;
+      background: #ffcc99;
+      border-radius: 50%;
+      position: relative;
+    }
+
+    /* Eyes */
+    .eye {
+      width: 15px;
+      height: 15px;
+      background: black;
+      border-radius: 50%;
+      position: absolute;
+      top: 40px;
+    }
+
+    .eye.left {
+      left: 35px;
+    }
+
+    .eye.right {
+      right: 35px;
+    }
+
+    /* Mouth */
+    .mouth {
+      width: 40px;
+      height: 20px;
+      border-bottom: 4px solid black;
+      border-radius: 0 0 40px 40px;
+      position: absolute;
+      bottom: 30px;
+      left: 40px;
+    }
+
+    /* Body */
+    .body {
+      width: 100px;
+      height: 120px;
+      background: #4caf50;
+      margin: auto;
+      border-radius: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="character">
+    <div class="head">
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="mouth"></div>
+    </div>
+    <div class="body"></div>
+  </div>
+
+</body>
+</html>

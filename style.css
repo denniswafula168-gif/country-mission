@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+#map {
+  height: 500px;
+  width: 100%;
+  border: 3px solid #333;
+  margin-top: 10px;
+}
+
+#controls {
+  margin-top: 10px;
+}
+
+#controls button,
+#controls select {
+  padding: 6px 10px;
+  margin-right: 5px;
+  font-size: 14px;
+}
+
